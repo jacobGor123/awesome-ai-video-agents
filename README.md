@@ -28,6 +28,8 @@ A tool belongs here if it does at least two of these:
 - [Pippit](https://www.pippit.ai/tools/video-agent) - ByteDance's creative agent powered by CapCut. Video agent, image agent and digital avatars in one product, aimed at e-commerce and TikTok Shop content.
 - [iMideo AI Video Agent](https://imideo.io/ai-video-agent) - Chat-based workspace for making and refining visual clips from your own photos and videos: image to video, reference to video, video to video, extension, and face/head/body swap. Shows a confirmation card with model, settings and credit cost before anything runs. [Demo video](https://www.youtube.com/watch?v=Ayukx2YVlvc) (49s, real run).
 
+- [Maestro](https://studio.acedata.cloud/maestro) - Turns a brief and reference media into a narrated, captioned video through multiple production steps, with edit or extension requests using the previous task ID.
+
 ## Comparison
 
 | Agent | Best for | Inputs | How you revise | Output |
@@ -37,6 +39,8 @@ A tool belongs here if it does at least two of these:
 | Agent Opus | Daily social content, ad variants | Idea, script, audio, brand assets | Remix templates, regenerate | Publish-ready short video |
 | Pippit | E-commerce, TikTok marketing | Link, file, media, reference video | Keep chatting | Marketing video, images, avatar clips |
 | iMideo AI Video Agent | Iterating on clips from your own media | Text, images, MP4 video | Chat on top of the last result | Generated images and clips, extended or swapped step by step |
+
+| Maestro | Narrated product explainers and training clips | Brief, reference images, video or audio | Edit or extend by referencing the original task ID | Narrated video with captions |
 
 ## Guides
 
